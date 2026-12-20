@@ -6,3 +6,4 @@
 | p27-goal-虎尾糖廠-2.jpg | [Scene in Huwei Sugar Factory 02.jpg](https://commons.wikimedia.org/wiki/File:Scene_in_Huwei_Sugar_Factory_02.jpg) | CC BY-SA 2.0 |
 | p27-goal-虎尾糖廠-3.jpg | [Scene in Huwei Sugar Factory 05.jpg](https://commons.wikimedia.org/wiki/File:Scene_in_Huwei_Sugar_Factory_05.jpg) | CC BY-SA 4.0 |
 | p27-goal-虎尾糖廠-4.jpg | [Remote view of Huwei Sugar Factory 02.jpg](https://commons.wikimedia.org/wiki/File:Remote_view_of_Huwei_Sugar_Factory_02.jpg) | CC BY-SA 4.0 |
+| p6-自我介紹-虎尾驛.jpg | 同 assets/photos/虎尾驛-1-wiki.jpg（見 assets/photos 來源） | 同原檔 |
