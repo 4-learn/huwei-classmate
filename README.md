@@ -23,7 +23,7 @@
 | 故事表（地標故事、訪談、修改紀錄） | [虎科同學 v3 故事表](https://docs.google.com/spreadsheets/d/119pAS6GOfOuG-8-Z0whtJMir1UR41_VsgllDkP5N-W8/edit)（任何人可檢視，只有老師能直接編輯） |
 | LINE BOT 操作手冊 | [huwei-skill/line/OPS.md](https://github.com/4-learn/huwei-skill/blob/main/line/OPS.md) |
 | 學生作品封存 | [archive/2026-fall/](archive/2026-fall/) |
-| 舊版（v1：Gemini + Google Sheet） | [4-learn/rag-kit](https://github.com/4-learn/rag-kit)（已封存） |
+| 舊版（v1：Gemini + Google Sheet） | [4-learn/rag-kit](https://github.com/4-learn/rag-kit)（停用，README 有重建方式） |
 
 ## 系統架構（2026 秋）
 
@@ -40,7 +40,7 @@
 
 ## 下學期重新部署
 
-照 [huwei-skill 的 README](https://github.com/4-learn/huwei-skill#readme) 和 [OPS.md](https://github.com/4-learn/huwei-skill/blob/main/line/OPS.md)：
+完整步驟（含目前狀態、金鑰在哪、tunnel、Apps Script）：**[huwei-skill/REBUILD.md](https://github.com/4-learn/huwei-skill/blob/main/REBUILD.md)**。重點：
 
 1. 開 Swarm 站台，裝 huwei：`git clone https://github.com/4-learn/huwei-skill /tmp/huwei-skill && bash /tmp/huwei-skill/install.sh`
 2. 放金鑰：OpenAI、中央氣象署（`data/.cwa_key`）；故事表寫入網址放 LINE 程式那台
